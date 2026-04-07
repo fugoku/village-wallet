@@ -15,7 +15,6 @@ ios/Pods/
 ios/build/
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -25,8 +24,6 @@ ios/build/
 Thumbs.db
 
 # Env files
-.env
-.env.local
 
 # Private keys 
 *.pem
